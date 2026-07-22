@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GenericParserApi.Tests/GenericParserApi.Tests.csproj" />
+  <Project Path="GenericParserApi/GenericParserApi.csproj" />
+</Solution>
